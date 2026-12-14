@@ -1,0 +1,8 @@
+extends: base.yaml
+stage: pretrain
+dataset: hcp
+optimizer:
+  lr: 1.0e-05
+training:
+  epochs: 300
+  batch_size: 100

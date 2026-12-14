@@ -1,0 +1,33 @@
+stage: train
+encoder:
+  patch_size: 32
+  embed_dim: 512
+  depth: 30
+  mlp_dim: 1024
+  dropout: 0.0
+model:
+  output_dim: 512
+  visual_dim: 512
+  semantic_dim: 512
+  target_trainable: true
+graph:
+  k_neighbors: 35
+  omega: 2.0
+  mu: 0.0001
+  include_self: false
+loss:
+  eta: 0.3
+  tau: 1.5
+  xi: 0.4
+  rho: 1.0
+  lambda_intra: 0.6
+  lambda_inter: 0.4
+  topology_reduction: sum
+optimizer:
+  weight_decay: 0.0001
+training:
+  epochs: 200
+  grad_clip: 1.0
+  scheduler: constant
+mae:
+  mask_ratio: 0.9

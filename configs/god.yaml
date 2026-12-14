@@ -1,0 +1,5 @@
+extends: base.yaml
+dataset: god
+loss:
+  eta: 0.2
+  xi: 0.2

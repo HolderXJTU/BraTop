@@ -1,0 +1,23 @@
+extends: tod.yaml
+protocol_id: tod_reanalysis_2026
+protocol:
+  split_seed: 2026
+  require_validation: true
+  expected_image_counts:
+    train: 360
+    val: 60
+    unseen_test: 60
+  expected_main_query_counts:
+    seen_test: 60
+    unseen_test: 60
+  validation_candidate_count: 420
+  main_test_candidate_count: 420
+  refit_with_validation: false
+  test_repeat_averaging: false
+training:
+  selection_metric: validation_top1
+  selection_tie_break: earlier_epoch
+normalization:
+  fit_partition: train
+  drop_zero_variance: true
+  drop_invalid_training_voxels: true

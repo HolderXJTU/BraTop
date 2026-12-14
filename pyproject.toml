@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bratop"
+version = "0.2.0"
+description = "BraTop visual-semantic topology learning"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.2", "PyYAML>=6", "scipy>=1.10", "nibabel>=5", "Pillow>=10"]
+
+[project.optional-dependencies]
+teachers = ["transformers>=4.45", "safetensors>=0.4"]
+datasets = ["h5py>=3.10", "pandas>=2"]
+
+[project.scripts]
+bratop = "bratop.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
