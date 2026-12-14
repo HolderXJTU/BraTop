@@ -6,12 +6,11 @@ BraTop learns visual and semantic representations from fMRI responses for object
 
 ## Datasets
 
-The data interfaces cover **Topological Object Decoding (TOD)**, **Generic Object Decoding (GOD)**, and the **Natural Scenes Dataset (NSD)**. **Human Connectome Project (HCP)** data are supported for masked-voxel pretraining.
+The data interfaces cover **Topological Object Decoding (TOD)**, **Generic Object Decoding (GOD)**. **Human Connectome Project (HCP)** data are supported for masked-voxel pretraining.
 
 Public dataset information is available at:
 
 - [Generic Object Decoding](https://github.com/KamitaniLab/GenericObjectDecoding)
-- [Natural Scenes Dataset](https://cvnlab.slite.page/p/M3ZvPmfgU3/General-Information)
 - [HCP Young Adult](https://www.humanconnectome.org/study/hcp-young-adult)
 
 Dataset files are obtained separately. Downstream training reads a prepared bundle containing:
